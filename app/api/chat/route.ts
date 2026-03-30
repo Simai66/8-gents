@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
-import { getAgentById } from '@/app/agents-data'
+import { getAgentById } from '../../agents-data'
 
 const client = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
